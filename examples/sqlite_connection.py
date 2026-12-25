@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 zydo and agent-readable contributors
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """
 Example: Adding agent-readable docs to a class you don't own.
 

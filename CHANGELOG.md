@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Adopted MITNC-1.0 for new distributions and added a training-only
+  ClaudeBot opt-out. Prior MIT releases retain their original terms.
+
 ## [0.3.1] - 2026-08-23
 
 ### Documentation

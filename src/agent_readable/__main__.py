@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 zydo and agent-readable contributors
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """CLI: ``agent-readable package.module:ClassName``,
 ``agent-readable package.module.ClassName``,
 ``agent-readable package.module:Class.method``,

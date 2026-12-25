@@ -1,6 +1,6 @@
 # agent-readable
 
-[![CI](https://raw.githubusercontent.com/zydo/agent-readable/main/.github/badges/ci.svg)](https://github.com/zydo/agent-readable/actions/workflows/ci.yml) [![PyPI](https://raw.githubusercontent.com/zydo/agent-readable/main/.github/badges/pypi.svg)](https://pypi.org/project/agent-readable/)
+[![CI](https://raw.githubusercontent.com/zydo/agent-readable/main/.github/badges/ci.svg)](https://github.com/zydo/agent-readable/actions/workflows/ci.yml) [![PyPI](https://raw.githubusercontent.com/zydo/agent-readable/main/.github/badges/pypi.svg)](https://pypi.org/project/agent-readable/) [![License: MITNC-1.0](https://raw.githubusercontent.com/zydo/agent-readable/main/.github/badges/license.svg)](https://github.com/zydo/agent-readable/blob/main/LICENSE)
 
 Stop coding agents from hallucinating Python APIs. `agent_help(target)` reads the live public API surface from any Python class, module, function, or method and renders compact, agent-oriented Markdown with current signatures and docstring summaries. When a library opts in, it can also return class-level usage rules such as lifecycle order, preconditions, and anti-patterns.
 
@@ -67,4 +67,9 @@ class Sensor:
 
 ## License
 
-[MIT](LICENSE)
+[MITNC-1.0](https://github.com/zydo/agent-readable/blob/main/LICENSE) is a source-available license. See Section 2 for the
+Anthropic exclusions and redistribution conditions. Earlier releases
+distributed under [MIT](https://github.com/zydo/agent-readable/blob/main/history/LICENSE.previous.txt) retain their original terms.
+
+The [crawler policy](https://github.com/zydo/agent-readable/blob/main/robots.txt) opts out of ClaudeBot training collection
+and leaves search indexing and user-initiated browsing available.

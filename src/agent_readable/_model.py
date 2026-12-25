@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 zydo and agent-readable contributors
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Structured, format-neutral model of agent-oriented documentation.
 
 This module owns **extraction**: turning a class, module, function, or method

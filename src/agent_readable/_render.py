@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 zydo and agent-readable contributors
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Markdown renderer for the :class:`HelpDoc` model.
 
 This is the only place that knows about Markdown syntax. Adding another output

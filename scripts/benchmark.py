@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 zydo and agent-readable contributors
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Benchmark: does `agent_help()` context reduce API-hallucination failures?
 
 Compares two conditions on identical code-generation tasks against unfamiliar

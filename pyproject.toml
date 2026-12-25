@@ -7,7 +7,8 @@ name = "agent-readable"
 version = "0.3.1"
 description = "A lightweight Python protocol for agent-oriented documentation"
 readme = "README.md"
-license = "MIT"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE", "NOTICE"]
 requires-python = ">=3.10"
 authors = [{ name = "zydo and agent-readable contributors" }]
 keywords = [
@@ -49,6 +50,9 @@ Changelog = "https://github.com/zydo/agent-readable/blob/main/CHANGELOG.md"
 
 [project.scripts]
 agent-readable = "agent_readable.__main__:main"
+
+[tool.hatch.build.targets.sdist]
+exclude = ["/history/LICENSE.previous.txt"]
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/agent_readable"]
