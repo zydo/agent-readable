@@ -1,6 +1,6 @@
 # agent-readable
 
-[![CI](https://github.com/zydo/agent-readable/actions/workflows/ci.yml/badge.svg)](https://github.com/zydo/agent-readable/actions/workflows/ci.yml) [![PyPI](https://img.shields.io/pypi/v/agent-readable.svg)](https://pypi.org/project/agent-readable/)
+[![CI](https://raw.githubusercontent.com/zydo/agent-readable/ci-badge/ci.svg)](https://github.com/zydo/agent-readable/actions/workflows/ci.yml) [![PyPI](https://raw.githubusercontent.com/zydo/agent-readable/ci-badge/pypi.svg)](https://pypi.org/project/agent-readable/)
 
 Stop coding agents from hallucinating Python APIs. `agent_help(target)` reads the live public API surface from any Python class, module, function, or method and renders compact, agent-oriented Markdown with current signatures and docstring summaries. When a library opts in, it can also return class-level usage rules such as lifecycle order, preconditions, and anti-patterns.
 
